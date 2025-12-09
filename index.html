@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="description" content="测测你的内耗指数，识别自我攻击模式，获得专业的改善建议">
+  <meta name="keywords" content="内耗,心理测评,自我攻击,完美主义,拖延,焦虑">
+  <title>内耗指数 & 自我攻击模式测评</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/style.css">
+  
+  <!-- Chart.js for radar chart -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  
+  <!-- ========== 首页 ========== -->
+  <div id="landingPage" class="page landing-page">
+    <div class="container landing-content">
+      <h1 class="landing-title">内耗指数 & 自我攻击模式测评</h1>
+      <p class="landing-subtitle">
+        最近很累？总是想太多？<br>
+        测测你的精神"耗电量"在哪里
+      </p>
+      
+      <div class="landing-stats">
+        已有 100,000+ 人测试
+      </div>
+      
+      <button id="startBtn" class="btn btn-primary">
+        开始测评
+      </button>
+    </div>
+  </div>
+  
+  <!-- ========== 答题页 ========== -->
+  <div id="quizPage" class="page quiz-page hidden">
+    <div class="container">
+      <!-- 进度条 -->
+      <div class="progress-bar">
+        <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+      </div>
+      <div id="progressText" class="progress-text">1 / 24</div>
+      
+      <!-- 题目卡片 -->
+      <div class="question-card">
+        <div id="questionText" class="question-text">
+          题目加载中...
+        </div>
+        
+        <div id="optionsList" class="options-list">
+          <!-- 选项将通过JS动态生成 -->
+        </div>
+      </div>
+      
+      <!-- 导航按钮 -->
+      <div class="quiz-nav">
+        <button id="prevBtn" class="btn btn-secondary">
+          ← 上一题
+        </button>
+        <button id="nextBtn" class="btn btn-secondary" disabled>
+          下一题 →
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- ========== 结果页 ========== -->
+  <div id="resultPage" class="page result-page hidden">
+    <div class="container">
+      <!-- 结果头部 -->
+      <div class="result-header">
+        <div class="result-title">你的内耗画像：</div>
+        <div id="personaType" class="result-type">加载中...</div>
+        <div class="result-title" style="margin-top: 1rem;">总体内耗等级：</div>
+        <span id="totalLevel" class="result-level">-</span>
+      </div>
+      
+      <!-- 雷达图 -->
+      <div class="chart-container">
+        <canvas id="radarChart" width="400" height="400"></canvas>
+      </div>
+      
+      <!-- 维度详情 -->
+      <div class="dimensions-card">
+        <div class="card-title">📊 维度详情</div>
+        <div id="dimensionsList">
+          <!-- 通过JS动态生成 -->
+        </div>
+      </div>
+      
+      <!-- 核心画像 -->
+      <div class="detail-card">
+        <div class="card-title">💡 核心画像</div>
+        <div id="personaSummary" class="detail-summary">
+          <!-- 通过JS动态生成 -->
+        </div>
+        
+        <div id="characteristicsSection" class="detail-section">
+          <div class="section-title">典型表现</div>
+          <ul id="characteristicsList" class="detail-list">
+            <!-- 通过JS动态生成 -->
+          </ul>
+        </div>
+      </div>
+      
+      <!-- 可能的风险 -->
+      <div id="risksSection" class="detail-card">
+        <div class="card-title">⚠️ 可能的风险</div>
+        <ul id="risksList" class="detail-list">
+          <!-- 通过JS动态生成 -->
+        </ul>
+      </div>
+      
+      <!-- 改善建议 -->
+      <div id="suggestionsSection" class="detail-card">
+        <div class="card-title">✨ 改善建议</div>
+        <div id="suggestionsList">
+          <!-- 通过JS动态生成 -->
+        </div>
+      </div>
+      
+      <!-- 免责声明 -->
+      <div class="disclaimer">
+        <strong>重要说明：</strong>
+        本测评旨在帮助你识别自己的内耗模式和自我对话习惯，结果仅供自我了解和成长参考，
+        <strong>不构成任何医学或心理诊断结论</strong>。
+        如果你长期陷入严重的情绪低落、绝望，或出现了伤害自己/他人的念头，
+        请尽快联系专业心理咨询师或精神科医生。
+      </div>
+      
+      <!-- 操作按钮 -->
+      <div class="result-actions">
+        <button id="retakeBtn" class="btn btn-primary">
+          重新测评
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- JavaScript -->
+  <script src="./js/calculator.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "dimension": "R",
+    "text": "遇到让自己难堪或后悔的事，我会在脑海里一遍遍重播那个画面。",
+    "reverse": false
+  },
+  {
+    "id": 2,
+    "dimension": "R",
+    "text": "就算事情已经结束很久了，我还是会忍不住去想'当时要是换一种做法就好了'。",
+    "reverse": false
+  },
+  {
+    "id": 3,
+    "dimension": "R",
+    "text": "晚上躺下睡觉时，我的大脑经常停不下来，总在回顾白天发生的事。",
+    "reverse": false
+  },
+  {
+    "id": 4,
+    "dimension": "R",
+    "text": "别人一句无心的话，我可能会反复琢磨很久。",
+    "reverse": false
+  },
+  {
+    "id": 5,
+    "dimension": "R",
+    "text": "我可以比较快地从一件不愉快的事情里走出来。",
+    "reverse": true
+  },
+  {
+    "id": 6,
+    "dimension": "R",
+    "text": "当事情已经无力改变时，我一般不会再继续纠结。",
+    "reverse": true
+  },
+  {
+    "id": 7,
+    "dimension": "S",
+    "text": "出了问题，我第一反应通常是'肯定是我不够好'。",
+    "reverse": false
+  },
+  {
+    "id": 8,
+    "dimension": "S",
+    "text": "即使是小失误，我也会在心里反复责备自己。",
+    "reverse": false
+  },
+  {
+    "id": 9,
+    "dimension": "S",
+    "text": "我心里对自己的评价，常常是苛刻和挑剔大于温柔。",
+    "reverse": false
+  },
+  {
+    "id": 10,
+    "dimension": "S",
+    "text": "当别人夸我时，我很难真正相信，对这些好话有点不适应。",
+    "reverse": false
+  },
+  {
+    "id": 11,
+    "dimension": "S",
+    "text": "我能够接受自己有缺点、会犯错，不会因此全盘否定自己。",
+    "reverse": true
+  },
+  {
+    "id": 12,
+    "dimension": "S",
+    "text": "如果我已经尽力了，即使结果不好，我也能相对心安。",
+    "reverse": true
+  },
+  {
+    "id": 13,
+    "dimension": "P",
+    "text": "在开始做一件事之前，我会想要把所有细节都想清楚，否则就很难动手。",
+    "reverse": false
+  },
+  {
+    "id": 14,
+    "dimension": "P",
+    "text": "只要想到'万一做不好'，我就会犹豫、拖延或干脆不做。",
+    "reverse": false
+  },
+  {
+    "id": 15,
+    "dimension": "P",
+    "text": "在别人眼里，我可能已经做得不错了，但我自己仍然觉得'远远不够'。",
+    "reverse": false
+  },
+  {
+    "id": 16,
+    "dimension": "P",
+    "text": "对我来说，'及格'常常是不够的，我更希望做到接近完美。",
+    "reverse": false
+  },
+  {
+    "id": 17,
+    "dimension": "P",
+    "text": "我可以允许自己在一些事情上'差不多就好'，不一定要做到最好。",
+    "reverse": true
+  },
+  {
+    "id": 18,
+    "dimension": "P",
+    "text": "即便结果可能不完美，我也愿意先行动，再在过程中调整。",
+    "reverse": true
+  },
+  {
+    "id": 19,
+    "dimension": "A",
+    "text": "我经常一边说'要开始做了'，一边又刷手机、分心拖到很晚。",
+    "reverse": false
+  },
+  {
+    "id": 20,
+    "dimension": "A",
+    "text": "面对重要任务，我会不自觉先去做一些无关紧要的小事。",
+    "reverse": false
+  },
+  {
+    "id": 21,
+    "dimension": "A",
+    "text": "很多计划在我脑子里想了很多遍，但真正执行的只有一小部分。",
+    "reverse": false
+  },
+  {
+    "id": 22,
+    "dimension": "A",
+    "text": "一想到要面对困难或未知，我就想先逃开，哪怕只是先睡一觉。",
+    "reverse": false
+  },
+  {
+    "id": 23,
+    "dimension": "A",
+    "text": "一旦我真正投入做事，其实效率还不错。",
+    "reverse": true
+  },
+  {
+    "id": 24,
+    "dimension": "A",
+    "text": "我能按时完成大部分重要的事情，即使过程中有点拖延。",
+    "reverse": true
+  }
+]
